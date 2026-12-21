@@ -17,3 +17,4 @@ Introduction to the shell: navigation, looking around, manipulating files, and w
 | `10-back` | Changes the working directory to the previous one. |
 | `11-lists` | Lists all files (including hidden) in the current directory, the parent directory and `/boot`, in long format. |
 | `12-file_type` | Prints the type of the file named `iamafile` located in `/tmp`. |
+| `13-symbolic_link` | Creates a symbolic link to `/bin/ls`, named `__ls__`, in the current working directory. |
