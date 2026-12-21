@@ -17,3 +17,4 @@ This project covers Linux file permissions: chmod, sudo, su, chown, chgrp, and u
 | `8-James_Bond` | Sets the permissions of the file `hello`: no permissions for owner and group, all permissions for other users. |
 | `9-John_Doe` | Sets the mode of the file `hello` to `-rwxr-x-wx`. |
 | `10-mirror_permissions` | Sets the mode of the file `hello` the same as the mode of `olleh`. |
+| `11-directories_permissions` | Adds execute permission to all subdirectories of the current directory for the owner, the group owner and all other users. Regular files are not changed. |
