@@ -16,3 +16,4 @@ Introduction to the shell: navigation, looking around, manipulating files, and w
 | `9-firstdirdeletion` | Deletes the directory `my_first_directory` in `/tmp`. |
 | `10-back` | Changes the working directory to the previous one. |
 | `11-lists` | Lists all files (including hidden) in the current directory, the parent directory and `/boot`, in long format. |
+| `12-file_type` | Prints the type of the file named `iamafile` located in `/tmp`. |
