@@ -4,3 +4,4 @@ Repository for the Holberton School shell projects. Each project lives in its ow
 
 - `basics/`: introduction to the shell (navigation, files, commands).
 - `permissions/`: file permissions, users and groups.
+- `redirections/`: I/O redirection, pipes and filters.

@@ -1,0 +1,9 @@
+# Redirections
+
+This project covers I/O redirection, pipes, special characters and filters: echo, cat, head, tail, find, wc, sort, uniq, grep, tr, rev, cut, and the /etc/passwd format.
+
+## Scripts
+
+| Script | Description |
+|--------|-------------|
+| `0-hello_world` | Prints "Hello, World", followed by a new line, to the standard output. |
