@@ -14,3 +14,4 @@ This project covers I/O redirection, pipes, special characters and filters: echo
 | `5-firstlines` | Displays the first 10 lines of `/etc/passwd`. |
 | `6-third_line` | Displays the third line of the file `iacta`. |
 | `7-file` | Creates a file with a very special name (made of backslashes, quotes, `*`, `$`, `?` and `)`) containing `Best School` followed by a new line. |
+| `8-cwd_state` | Writes the result of `ls -la` into the file `ls_cwd_content` (overwrites it if it exists, creates it otherwise). |
