@@ -22,3 +22,4 @@ This project covers I/O redirection, pipes, special characters and filters: echo
 | `13-unique` | Takes a list of words as input (one per line) and prints, sorted, only the words that appear exactly once. |
 | `14-findthatword` | Displays lines containing the pattern "root" from the file `/etc/passwd`. |
 | `15-countthatword` | Displays the number of lines that contain the pattern "bin" in the file `/etc/passwd`. |
+| `16-whatsnext` | Displays lines containing the pattern "root" and 3 lines after them in the file `/etc/passwd`. |
