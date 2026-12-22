@@ -27,3 +27,4 @@ This project covers I/O redirection, pipes, special characters and filters: echo
 | `19-AZ` | Replaces all characters `A` and `c` from the input with `Z` and `e` respectively. |
 | `20-hiago` | Removes all letters `c` and `C` from the input. |
 | `21-reverse` | Reverses its input. |
+| `22-users_and_homes` | Displays all users and their home directories, sorted by users, based on `/etc/passwd`. |
