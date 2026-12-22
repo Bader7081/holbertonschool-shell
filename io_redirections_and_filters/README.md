@@ -7,3 +7,4 @@ This project covers I/O redirection, pipes, special characters and filters: echo
 | Script | Description |
 |--------|-------------|
 | `0-hello_world` | Prints "Hello, World", followed by a new line, to the standard output. |
+| `1-confused_smiley` | Displays a confused smiley `"(Ôo)'`. |
