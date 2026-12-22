@@ -18,3 +18,4 @@ This project covers I/O redirection, pipes, special characters and filters: echo
 | `9-duplicate_last_line` | Duplicates the last line of the file `iacta`. |
 | `10-no_more_js` | Deletes all the regular files with a `.js` extension in the current directory and all its subfolders. |
 | `11-directories` | Counts the number of directories and sub-directories in the current directory, including hidden ones (the current and parent directories are not counted). |
+| `12-newest_files` | Displays the 10 newest files in the current directory, one per line, from the newest to the oldest. |
