@@ -16,3 +16,4 @@ This project covers I/O redirection, pipes, special characters and filters: echo
 | `7-file` | Creates a file with a very special name (made of backslashes, quotes, `*`, `$`, `?` and `)`) containing `Best School` followed by a new line. |
 | `8-cwd_state` | Writes the result of `ls -la` into the file `ls_cwd_content` (overwrites it if it exists, creates it otherwise). |
 | `9-duplicate_last_line` | Duplicates the last line of the file `iacta`. |
+| `10-no_more_js` | Deletes all the regular files with a `.js` extension in the current directory and all its subfolders. |
