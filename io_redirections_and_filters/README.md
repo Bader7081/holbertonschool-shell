@@ -24,3 +24,4 @@ This project covers I/O redirection, pipes, special characters and filters: echo
 | `15-countthatword` | Displays the number of lines that contain the pattern "bin" in the file `/etc/passwd`. |
 | `16-whatsnext` | Displays lines containing the pattern "root" and 3 lines after them in the file `/etc/passwd`. |
 | `18-letteronly` | Displays all lines of the file `/etc/ssh/sshd_config` starting with a letter (capital letters included). |
+| `19-AZ` | Replaces all characters `A` and `c` from the input with `Z` and `e` respectively. |
