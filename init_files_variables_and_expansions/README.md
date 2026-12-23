@@ -19,3 +19,4 @@ This project covers shell initialization files, variables, expansions, arithmeti
 | `10-love_exponent_breath` | Displays the result of `BREATH` to the power `LOVE`, followed by a new line. |
 | `11-binary_to_decimal` | Converts a number from base 2 (stored in `BINARY`) to base 10, followed by a new line. |
 | `12-combinations` | Prints all possible combinations of two lowercase letters, in alphabetical order, except `oo`. |
+| `13-print_float` | Prints the number stored in `NUM` with two decimal places, followed by a new line. |
