@@ -11,3 +11,4 @@ This project covers shell initialization files, variables, expansions, arithmeti
 | `2-path` | Adds `/action` to the end of the `PATH`. |
 | `3-paths` | Counts the number of directories in the `PATH`. |
 | `4-global_variables` | Lists environment variables. |
+| `5-local_variables` | Lists all local variables, environment variables and functions. |
